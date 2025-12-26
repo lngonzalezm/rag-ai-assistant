@@ -47,7 +47,6 @@ Crear archivo `.env` dentro de `backend/`
 
 OPENAI_API_KEY=tu_api_key_aqui
 MODEL_NAME=gpt-4o-mini
-USE_MOCK_LLM=false   # cambiar a true para modo offline
 
 ---
 
