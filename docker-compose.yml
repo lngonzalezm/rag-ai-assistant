@@ -7,7 +7,6 @@ services:
     environment:
       # Path persistente para Chroma dentro del contenedor
       - CHROMA_PATH=/app/chroma_db
-      # LLM_PROVIDER=mock por defecto; puedes cambiarlo a openai si tienes cuota
       - LLM_PROVIDER=openia
     volumes:
       - backend_chroma:/app/chroma_db
@@ -18,7 +17,6 @@ services:
     build:
       context: ./frontend
       args:
-        # El navegador accede siempre por el puerto publicado del host
         VITE_API_URL: http://localhost:8000
     ports:
       - "5173:80"

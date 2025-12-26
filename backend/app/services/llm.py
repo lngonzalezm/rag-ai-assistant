@@ -16,8 +16,7 @@ MODEL_NAME = os.getenv("MODEL_NAME", "gpt-4o-mini")
 
 def generate_response(context: str, question: str) -> str:
     """
-    Genera respuesta usando OpenAI SIEMPRE.
-    No existe modo mock ni respuestas simuladas.
+    Genera respuesta usando OpenAI 
     """
 
     if OpenAI is None:

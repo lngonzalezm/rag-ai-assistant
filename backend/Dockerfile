@@ -18,10 +18,10 @@ WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 
-# Copiamos las libs instaladas
+# Copia las libs instaladas
 COPY --from=builder /install /usr/local
 
-# Copiamos el código
+# Copia el código
 COPY app ./app
 
 EXPOSE 8000

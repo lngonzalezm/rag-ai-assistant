@@ -17,7 +17,7 @@ RUN npm run build
 # Etapa 2: Nginx para servir estático
 FROM nginx:alpine
 
-# Copiamos build
+# Copia build
 COPY --from=build /app/dist /usr/share/nginx/html
 
 # Config básica de Nginx (opcional extra)

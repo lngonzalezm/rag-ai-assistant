@@ -10,7 +10,7 @@ from app.services.vector_store import add_documents
 
 router = APIRouter()
 
-# Extensiones que vamos a soportar
+# Extensiones que soporta
 ALLOWED_EXTENSIONS = {".pdf", ".txt", ".md"}
 
 

@@ -37,7 +37,7 @@ def query_rag(payload: QueryRequest):
     metas = results["metadatas"][0]
     dists = results["distances"][0]
 
-    # Concatenamos todo el contexto para el LLM/mock
+    # Concatena todo el contexto para el LLM
     context = "\n".join(docs)
 
     answer = generate_response(context, question)

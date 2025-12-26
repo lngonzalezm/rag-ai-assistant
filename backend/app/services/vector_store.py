@@ -4,7 +4,7 @@ from typing import List, Dict, Any
 import chromadb
 from chromadb.config import Settings
 
-# Carpeta persistente (se puede parametrizar por env)
+# Carpeta persistente
 CHROMA_PATH = os.getenv("CHROMA_PATH", "./chroma_db")
 
 # Cliente persistente con configuración explícita
